@@ -1,0 +1,6 @@
+@Nexotek.api_HostAddress = http://localhost:5130
+
+GET {{Nexotek.api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
